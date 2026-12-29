@@ -1,0 +1,8 @@
+role                       middle              random              random               first                last               worst                look
+stores              74 w58% d11S1         76 w50% d12         78 w58% d12       76 w75% d11S1         59 w0% d7S5        46 w8% d2S10         87 w92% d12
+procurement         69 w25% d10S2       66 w50% d10S2      68 w42% d9C2S1       48 w0% C8d3S1         78 w67% d12        38 w0% C11S1        90 w100% d12
+processing            78 w75% d12       74 w50% d11S1         79 w75% d12        63 w17% d7S5         61 w0% d8S4        40 w0% S11d1        89 w100% d12
+packaging             74 w42% d12        64 w17% d9S3       72 w58% d11S1         58 w8% d6S6        47 w0% d2S10          38 w0% S12        86 w100% d12
+quality             78 w83% d11S1       70 w42% d10S2         77 w67% d12         53 w8% d3S9       70 w42% d11S1          41 w0% S12        90 w100% d12
+etp               68 w25% d10R1S1      65 w33% d8R3S1        69 w33% d9R3        62 w17% d7S5          48 w0% R12        42 w0% R10S2         86 w92% d12
+admin                 81 w92% d12         76 w58% d12         80 w75% d12       78 w83% d11S1         55 w8% d4S8         50 w0% S8d4        90 w100% d12
