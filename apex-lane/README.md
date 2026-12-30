@@ -2,7 +2,7 @@
 
 **Created by Devansh Mangal.** A neon top-down arcade highway racer.
 
-**Play now:** https://devanshmangal17.github.io/games/apex-lane/
+**Play now:** https://devanshmangal17.github.io/supply-chain-manufacturing-simulation/apex-lane/
 
 A neon top-down HTML5 Canvas highway racer for the public, plus a private in-app Admin Dashboard that only one Google account can open.
 
@@ -57,7 +57,7 @@ apex-lane/
 
 > The Firebase web config is **not a secret**. Every visitor's browser needs it. Security comes entirely from `firestore.rules`.
 
-**GitHub Pages:** the public link above is built from this folder by the games repo's Pages workflow. Until you paste Firebase keys into `firebase-config.js`, the game runs in play-only mode: no submission form and no Admin link. Once keys are in, add `devanshmangal17.github.io` under *Authentication → Settings → Authorized domains* so admin sign-in works there.
+**GitHub Pages:** the public link above is built from this folder by this repo's Pages workflow. Until you paste Firebase keys into `firebase-config.js`, the game runs in play-only mode: no submission form and no Admin link. Once keys are in, add `devanshmangal17.github.io` under *Authentication → Settings → Authorized domains* so admin sign-in works there.
 
 **Local preview:** run `npm run serve` and open <http://localhost:8000>, or run `firebase emulators:start --only hosting` and open <http://localhost:5000>. Opening `index.html` directly from disk will not work because ES modules need a web server. Google sign-in works on `localhost`.
 

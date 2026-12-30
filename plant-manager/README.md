@@ -4,7 +4,7 @@ A turn-based operations game set in Plant 7, a fictional specialty powder plant.
 
 ## Run it
 
-Play it at https://devanshmangal17.github.io/games/plant-manager/
+Play it at https://devanshmangal17.github.io/supply-chain-manufacturing-simulation/plant-manager/
 
 To run it locally, with Node 20.19 or newer:
 
