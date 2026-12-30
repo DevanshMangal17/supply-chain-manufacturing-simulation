@@ -7,7 +7,6 @@ Browser games by Devansh Mangal. No installs and no sign-ups.
 | Game | About | Play | Source |
 |---|---|---|---|
 | Plant Manager Simulator | Run one department of a powder plant for 15 to 30 days and see each decision ripple through six others | [Open](https://devanshmangal17.github.io/supply-chain-manufacturing-simulation/plant-manager/) | [`plant-manager/`](plant-manager/) |
-| Apex Lane | Neon top-down highway racer: dodge traffic, grab nitro, chase your best score (keyboard or touch) | [Open](https://devanshmangal17.github.io/supply-chain-manufacturing-simulation/apex-lane/) | [`apex-lane/`](apex-lane/) |
 
 ## Add a game
 
