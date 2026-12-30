@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  GAMES: plant-manager
+  GAMES: plant-manager apex-lane
 
 jobs:
   deploy:
